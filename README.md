@@ -1,14 +1,10 @@
 ![SKOOBY.APP — PUBLIC BLOCKCHAIN INTELLIGENCE](docs/media/portfolio-cover.svg)
 
-# #b8fa57
-
-Skooby.app — Bitcoin & Ethereum Address Lookup
+# Skooby.app — Bitcoin & Ethereum Address Lookup
 
 Turn a public Bitcoin or Ethereum address into a readable case file with transaction maps, source-linked evidence, and a downloadable case card. Public address research requires no wallet connection.
 
-**Skooby.app** turns a public Bitcoin or Ethereum address into a readable case file: transaction maps, source-linked evidence, and a card you can share. No wallet connection is required for research.
-
-Start at [`/tracker?demo=1`](https://skooby.app/tracker?demo=1) for a clearly labeled fictional example, or enter a public address at [`/tracker`](https://skooby.app/tracker).
+[Try the fictional demo](https://skooby.app/tracker?demo=1) · [Open the tracker](https://skooby.app/tracker) · [Portfolio](https://github.com/Swervegod1/Chasestemple)
 
 ## Wallet case files
 
